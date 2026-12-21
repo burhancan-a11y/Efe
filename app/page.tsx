@@ -28,7 +28,7 @@ export default function Home() {
         <article className="stat-card"><span>Bekleyen görev</span><strong>—</strong><small>Görev modülü kurulacak</small></article>
         <article className="stat-card"><span>Yaklaşan süre</span><strong>—</strong><small>Takvim entegrasyonu bekleniyor</small></article>
       </section>
-      <div className="section-heading"><div><span className="eyebrow">MODÜLLER</span><h2>Ofis yönetimi</h2></div><button className="text-button">Tüm modüller <ArrowUpRight size={16}/></button></div>
+      <div className="section-heading"><div><span className="eyebrow">MODÜLLER</span><h2>Ofis yönetimi</h2></div><a className="text-button" href="/team">Ekip yönetimi <ArrowUpRight size={16}/></a></div>
       <section className="module-grid">
         {modules.map(({ title, detail, icon: Icon }) => <article className="module-card" key={title}><div className="module-icon"><Icon size={21}/></div><h3>{title}</h3><p>{detail}</p><span className="module-link">Kurulum aşamasında <ArrowUpRight size={15}/></span></article>)}
       </section>
