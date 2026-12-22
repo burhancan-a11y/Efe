@@ -17,8 +17,9 @@ const modules = [
     title: "Beyanname & SGK Takvimi",
     detail: "Beyan, bildirim ve ödeme sürelerinin takibi.",
     icon: CalendarDays,
-    ready: false,
-    label: "Geliştirme sırasına alındı",
+    href: "/calendar",
+    ready: true,
+    label: "Kullanıma hazır",
   },
   {
     title: "LUCA Veri Kontrolü",
